@@ -1,0 +1,31 @@
+body {
+  background: #0f172a;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding-top: 40px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  width: 260px;
+  margin: auto;
+}
+
+li {
+  background: #e5e7eb;
+  color: #000;
+  padding: 12px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  cursor: grab;
+}
+
+li.dragging {
+  opacity: 0.5;
+}
+
+li.over {
+  border: 2px dashed #2563eb;
+}
